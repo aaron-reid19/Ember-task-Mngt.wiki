@@ -1,12 +1,12 @@
 # Build Timeline
 
-**Target:** April 10 · 16 days · 4 waves
+**Target:** April 13 · 18 days · 4 waves
 
 Structured so each wave unblocks the next. Tasks marked with `needs:` cannot start until those dependencies exist.
 
 ---
 
-## Wave 1 — Foundation · Mar 25–27
+## Wave 1 — Foundation · Mar 26–28
 
 > The shared contracts. Everything else depends on this wave being done first.
 
@@ -25,7 +25,7 @@ Structured so each wave unblocks the next. Tasks marked with `needs:` cannot sta
 
 ---
 
-## Wave 2 — Core Data + Independent UI · Mar 28–Apr 1
+## Wave 2 — Core Data + Independent UI · Mar 29–Apr 3
 
 > Aaron builds storage. Josh builds core logic. Kaley builds all screens that don't need live data.
 
@@ -53,7 +53,7 @@ Structured so each wave unblocks the next. Tasks marked with `needs:` cannot sta
 
 ---
 
-## Wave 3 — Integration · Apr 2–6
+## Wave 3 — Integration · Apr 4–8
 
 > Real hooks replace stubs. Screens wire to live data. Creature comes together.
 
@@ -78,7 +78,7 @@ Structured so each wave unblocks the next. Tasks marked with `needs:` cannot sta
 
 ---
 
-## Wave 4 — Completion + Polish · Apr 7–9
+## Wave 4 — Completion + Polish · Apr 9–11
 
 > Profile screen, final wiring, consistency pass.
 
@@ -97,8 +97,13 @@ Structured so each wave unblocks the next. Tasks marked with `needs:` cannot sta
 
 ---
 
-## Apr 10 — Submission Day
+## Apr 12 — Final Buffer Day
 
 - [ ] Final Android build verified on emulator
 - [ ] All screens reachable, no crashes on main flows
 - [ ] README updated
+- [ ] Any last fixes before submission
+
+---
+
+## Apr 13 — Submission Day 🎯
