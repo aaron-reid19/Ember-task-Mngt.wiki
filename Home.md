@@ -11,11 +11,12 @@
 
 | Page | Description |
 |---|---|
-| App Overview | Core mechanic, creature states, notifications |
-| Tech Stack | Frameworks, libraries, and storage decisions |
-| Architecture Decisions | ADR-001 through ADR-004 |
-| Task Delegation | Who owns what across UI / Logic / Data |
-| Project Timeline | Phase-by-phase progress log |
+| [App Overview](App-Overview) | Core mechanic, creature states, notifications |
+| [Tech Stack](Tech-Stack) | Frameworks, libraries, and storage decisions |
+| [Architecture Decisions](Architecture-Decisions) | ADR-001 through ADR-004 |
+| [Task Delegation](Task-Delegation) | Who owns what — task lists, component model, data flow |
+| [Build Timeline](Build-Timeline) | Wave-by-wave build plan with checkboxes, target Apr 10 |
+| [Project Timeline](Project-Timeline) | Phase-by-phase course progress log |
 
 ---
 
